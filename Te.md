@@ -1,0 +1,1 @@
+https://click.pstmrk.it/2sm/www.hackerrank.com%2Ftests%2F373eijtgn52%2Flogin%3Fb%3DeyJ1c2VybmFtZSI6ImJtYWRodTQ0NTU1QGdtYWlsLmNvbSIsInBhc3N3b3JkIjoiMTk1ZjA1ZTkiLCJoaWRlIjp0cnVlfQ%3D%3D/iVMhEQM/EDcI/_FFGxeahXY/aHJ3LXRlc3QtaW52aXRl
